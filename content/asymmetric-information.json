@@ -1,0 +1,68 @@
+{
+  "id": "asymmetric-information",
+  "title": "The economics of asymmetric information",
+  "domain": "Economics & finance",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Why good products can disappear from markets",
+      "body": "A buyer who cannot distinguish a reliable used car from a defective one offers a price reflecting average quality. Owners of reliable cars may reject that price, lowering the average quality of cars offered for sale. Buyers then reduce their willingness to pay further. George Akerlof's market for lemons illustrates how informational asymmetry can destroy mutually beneficial transactions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Information_asymmetry"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Adverse selection versus moral hazard",
+      "body": "Adverse selection concerns hidden characteristics before a transaction: people with higher expected medical costs may be more likely to buy generous insurance. Moral hazard concerns hidden actions after a transaction: insurance may alter the incentives to prevent losses. Both can arise without deception. Their remedies differ because one concerns selection into contracts and the other concerns behavior conditional on contracts.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Information_asymmetry"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "A simple unraveling model",
+      "body": "Suppose half the cars are worth 10,000 to buyers and half are worth 4,000. Risk-neutral buyers unable to distinguish quality offer at most 7,000 initially. If high-quality sellers require 8,000 and low-quality sellers require 3,000, only low-quality cars remain at that price. Rational buyers anticipating selection reduce their offer to 4,000. Trades involving high-quality cars disappear despite a potential surplus of 2,000 per car.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Information_asymmetry"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Signaling, screening and equilibrium",
+      "body": "An informed party can signal quality through an action that is less costly for high-quality types; an uninformed party can screen by offering contracts designed to induce self-selection. A warranty may signal reliability if expected repair costs differ sufficiently across sellers. Separating equilibria require incentive compatibility: each type must prefer its intended action or contract. Signals may also waste resources if they reveal type without increasing productivity.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Information_asymmetry",
+        "https://en.wikipedia.org/wiki/Signalling_(economics)"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Information design and institutional trade-offs",
+      "body": "Disclosure, certification and reputation can improve market functioning, but their effects depend on verification costs and strategic responses. Mandatory disclosure may reduce adverse selection while creating privacy costs or discouraging participation. In healthcare, risk adjustment can reduce incentives to select healthier patients, yet imperfect adjustment leaves residual incentives. The design problem is to improve information and align incentives without making measurement itself the dominant objective.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Information_asymmetry",
+        "https://en.wikipedia.org/wiki/Market_for_lemons"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Information asymmetry",
+      "url": "https://en.wikipedia.org/wiki/Information_asymmetry",
+      "rationale": "Foundational overview and references."
+    },
+    {
+      "title": "Market for lemons",
+      "url": "https://en.wikipedia.org/wiki/Market_for_lemons",
+      "rationale": "Explore a related mechanism or theoretical framework."
+    },
+    {
+      "title": "Signalling (economics)",
+      "url": "https://en.wikipedia.org/wiki/Signalling_(economics)",
+      "rationale": "Extend the analysis into a neighboring concept."
+    }
+  ]
+}
