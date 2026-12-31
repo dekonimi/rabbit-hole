@@ -1,0 +1,69 @@
+{
+  "id": "braess-paradox",
+  "title": "Braess's paradox",
+  "domain": "Technology & complex systems",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "When a new road makes everyone slower",
+      "body": "Adding capacity to a road network can increase travel time for every driver. The paradox arises because drivers independently select routes, changing congestion throughout the network. The new road expands the feasible choices of a central planner, but it can worsen the equilibrium reached by decentralized decisions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Braess%27s_paradox"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "A numerical network",
+      "body": "Consider 4,000 drivers traveling from S to T through either A or B. Travel times on S–A and B–T are x/100 minutes, where x is the number of users; A–T and S–B each take 45 minutes. Initially 2,000 drivers use each route, taking 65 minutes. Add a zero-cost directed link A–B. Each driver now has an incentive to use S–A–B–T; when all do so, travel time becomes 80 minutes.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Braess%27s_paradox"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Equilibrium is not optimization",
+      "body": "At a Wardrop equilibrium, no infinitesimal driver can improve travel time by switching routes alone. A system optimum instead minimizes total travel time Σ x_e t_e(x_e). The marginal social cost of an edge is t_e(x_e)+x_e t'_e(x_e), which includes congestion imposed on others. Individual route choices respond only to the first term unless pricing or coordination internalizes the externality.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Braess%27s_paradox",
+        "https://en.wikipedia.org/wiki/Wardrop_equilibrium"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Quantifying inefficiency",
+      "body": "The price of anarchy compares equilibrium social cost with optimal social cost. For nonatomic routing with nonnegative affine latency functions, the worst-case ratio is 4/3. This bound depends on the specified class of games and cost functions; it does not apply universally to traffic networks. Empirical demonstrations must also account for changing demand, route information and transient adjustment.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Braess%27s_paradox",
+        "https://en.wikipedia.org/wiki/Price_of_anarchy"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Designing for strategic behavior",
+      "body": "Removing an edge can improve equilibrium without improving the underlying feasible set. Congestion tolls can instead align private and social marginal costs under idealized conditions. Analogous effects occur in some communication and electricity networks, but their mechanisms differ. The general design lesson is to evaluate how participants respond to a new option rather than treating additional options as automatically beneficial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Braess%27s_paradox",
+        "https://en.wikipedia.org/wiki/Wardrop_equilibrium"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Braess's paradox",
+      "url": "https://en.wikipedia.org/wiki/Braess%27s_paradox",
+      "rationale": "Foundational overview and bibliography."
+    },
+    {
+      "title": "Wardrop equilibrium",
+      "url": "https://en.wikipedia.org/wiki/Wardrop_equilibrium",
+      "rationale": "Explore the underlying formal concept."
+    },
+    {
+      "title": "Price of anarchy",
+      "url": "https://en.wikipedia.org/wiki/Price_of_anarchy",
+      "rationale": "Extend the analysis to a related framework."
+    }
+  ]
+}
