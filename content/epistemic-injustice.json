@@ -1,0 +1,69 @@
+{
+  "id": "epistemic-injustice",
+  "title": "Epistemic injustice",
+  "domain": "Psychology & philosophy",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Being wronged as a knower",
+      "body": "Miranda Fricker's concept of epistemic injustice concerns harms to people in their capacity to contribute knowledge or make sense of experience. A person may be treated unfairly not merely because a decision disadvantages them, but because their testimony receives less credibility than it deserves or the shared interpretive resources needed to articulate their experience are inadequate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Epistemic_injustice"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Two distinct mechanisms",
+      "body": "Testimonial injustice occurs when identity prejudice produces an unjust credibility deficit. Hermeneutical injustice occurs when structural marginalization leaves gaps in collective interpretive resources, unfairly impairing someone's ability to understand or communicate significant experiences. These mechanisms can interact, but disagreement or misunderstanding alone does not establish either form of injustice.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Epistemic_injustice"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Credibility as an inference problem",
+      "body": "Listeners routinely assess testimony using expertise, track record and contextual evidence. The normative challenge is distinguishing relevant evidence from prejudicial proxies. Even a seemingly calibrated group-level prediction may be unfair when applied to an individual, particularly if historical exclusion shaped the data. Statistical calibration and epistemic justice are therefore not equivalent objectives.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Epistemic_injustice",
+        "https://en.wikipedia.org/wiki/Testimonial_injustice"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Beyond individual prejudice",
+      "body": "Institutional routines determine who is invited to speak, whose observations are documented and what categories are available for reporting problems. An organization can systematically lose knowledge without any single participant intending to exclude it. Conversely, not every credibility deficit is unjust: expertise and evidential quality matter. The framework requires a defensible account of the relevant wrong, not simply equal weighting of every claim.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Epistemic_injustice",
+        "https://en.wikipedia.org/wiki/Social_epistemology"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Designing epistemically better institutions",
+      "body": "Anonymous reporting, structured dissent and independent review may reduce some credibility distortions, but can also remove relevant contextual information or create new burdens. An institution should examine whether its procedures systematically exclude useful evidence and whether affected groups can contest the categories used to interpret their experience. Epistemic justice and accuracy can reinforce each other, but neither automatically guarantees the other.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Epistemic_injustice",
+        "https://en.wikipedia.org/wiki/Testimonial_injustice"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Epistemic injustice",
+      "url": "https://en.wikipedia.org/wiki/Epistemic_injustice",
+      "rationale": "Foundational overview and references."
+    },
+    {
+      "title": "Testimonial injustice",
+      "url": "https://en.wikipedia.org/wiki/Testimonial_injustice",
+      "rationale": "Examine a central related concept."
+    },
+    {
+      "title": "Social epistemology",
+      "url": "https://en.wikipedia.org/wiki/Social_epistemology",
+      "rationale": "Explore the wider theoretical context."
+    }
+  ]
+}
