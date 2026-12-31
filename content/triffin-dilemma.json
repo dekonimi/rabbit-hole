@@ -1,0 +1,69 @@
+{
+  "id": "triffin-dilemma",
+  "title": "The Triffin dilemma",
+  "domain": "History & geopolitics",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "The contradiction of a global reserve currency",
+      "body": "Under Bretton Woods, foreign monetary authorities could convert dollars into US gold at a fixed official price. Growing international trade required international liquidity, much of it supplied through dollar claims. Robert Triffin argued that expanding those claims could eventually undermine confidence in their convertibility. The system faced tension between supplying liquidity and preserving credibility.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Triffin_dilemma"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "The balance-sheet mechanism",
+      "body": "A central bank holding dollars has a claim on dollar-denominated assets, not necessarily a direct claim on a particular gold bar. Under the historical conversion arrangement, however, eligible official holders could demand gold. As external dollar liabilities expanded relative to US monetary gold, simultaneous conversion requests became harder to satisfy. Confidence depended on holders not exercising their conversion rights together.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Triffin_dilemma"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Stocks, flows and accounting identities",
+      "body": "A country's current account and net financial flows are linked by balance-of-payments accounting. But gross international asset and liability positions can grow even without a current-account deficit. Reserve assets can be supplied through financial intermediation, capital flows and offshore banking. Consequently, the popular claim that a reserve issuer must always run trade deficits is too strong, especially outside a gold-convertibility regime.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Triffin_dilemma",
+        "https://en.wikipedia.org/wiki/Bretton_Woods_system"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "What changed after 1971?",
+      "body": "The United States suspended official dollar-gold convertibility in 1971. The original fixed-conversion constraint no longer applies to today's fiat dollar. Modern versions of the dilemma concern the supply of safe assets, financial stability and possible tensions between domestic monetary objectives and international demand for liquidity. These are related mechanisms, not identical restatements of Triffin's original argument.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Triffin_dilemma",
+        "https://en.wikipedia.org/wiki/Reserve_currency"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Designing an international monetary system",
+      "body": "Alternatives include diversified reserve holdings, international reserve assets such as special drawing rights, and arrangements for emergency liquidity. Each faces trade-offs involving market depth, convertibility, governance and credibility. Network effects favor established currencies because widespread use lowers transaction costs. A durable alternative therefore requires more than a technically feasible unit of account: it needs institutions and markets capable of supporting trusted claims at scale.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Triffin_dilemma",
+        "https://en.wikipedia.org/wiki/Bretton_Woods_system"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Triffin dilemma",
+      "url": "https://en.wikipedia.org/wiki/Triffin_dilemma",
+      "rationale": "Historical overview and bibliography."
+    },
+    {
+      "title": "Bretton Woods system",
+      "url": "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+      "rationale": "Explore a central mechanism or historical context."
+    },
+    {
+      "title": "Reserve currency",
+      "url": "https://en.wikipedia.org/wiki/Reserve_currency",
+      "rationale": "Compare with a broader explanatory framework."
+    }
+  ]
+}
