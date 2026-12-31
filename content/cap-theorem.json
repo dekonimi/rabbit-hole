@@ -1,0 +1,69 @@
+{
+  "id": "cap-theorem",
+  "title": "The CAP theorem",
+  "domain": "Technology & complex systems",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Why distributed databases cannot promise everything",
+      "body": "When a network partition prevents replicas from communicating, a distributed data service cannot simultaneously guarantee linearizable consistency and availability for every request to a non-failing node. CAP is not a general instruction to choose two of three desirable properties at all times. It describes a specific impossibility under a communication failure model.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/CAP_theorem"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Defining the guarantees",
+      "body": "Linearizability requires operations to appear to occur atomically in an order respecting real-time precedence. CAP availability requires every request received by a non-failing node to eventually receive a response under the formal model. Partition tolerance concerns operation despite lost communication between groups of nodes. These definitions differ from everyday meanings of consistency and uptime.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/CAP_theorem"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "A minimal counterexample",
+      "body": "Two replicas initially store x = 0. A partition separates them. A client writes x = 1 to replica A and receives acknowledgment. A later client reads from replica B. If B must respond without communication, it cannot distinguish this execution from one in which no write occurred. Returning zero violates linearizability in the first execution; returning one violates it in the second. Waiting indefinitely violates availability.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/CAP_theorem",
+        "https://en.wikipedia.org/wiki/Linearizability"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "The trade-off is operation-specific",
+      "body": "A system may reject writes in a minority partition while permitting certain local reads with weaker guarantees. Quorum protocols can preserve linearizability with suitable coordination, but a partition without the required quorum cannot complete those operations. Eventual consistency allows temporary divergence and convergence under appropriate conditions; it does not by itself specify how conflicting updates are resolved.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/CAP_theorem",
+        "https://en.wikipedia.org/wiki/PACELC_theorem"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Beyond partitions",
+      "body": "PACELC highlights a further trade-off between latency and consistency even when the network is healthy. Stronger coordination may require additional round trips, while weaker guarantees can enable local responses. Application invariants determine which operations need coordination: a global uniqueness constraint differs from an append-only event log. The practical objective is to select guarantees per operation, rather than labeling an entire database with a simplistic CAP category.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/CAP_theorem",
+        "https://en.wikipedia.org/wiki/Linearizability"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "CAP theorem",
+      "url": "https://en.wikipedia.org/wiki/CAP_theorem",
+      "rationale": "Foundational overview and bibliography."
+    },
+    {
+      "title": "Linearizability",
+      "url": "https://en.wikipedia.org/wiki/Linearizability",
+      "rationale": "Explore the underlying formal concept."
+    },
+    {
+      "title": "PACELC theorem",
+      "url": "https://en.wikipedia.org/wiki/PACELC_theorem",
+      "rationale": "Extend the analysis to a related framework."
+    }
+  ]
+}
