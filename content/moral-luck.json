@@ -1,0 +1,69 @@
+{
+  "id": "moral-luck",
+  "title": "Moral luck",
+  "domain": "Psychology & philosophy",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Same decision, different consequences",
+      "body": "Two equally negligent drivers behave identically, but only one encounters a pedestrian and causes injury. Many people judge the driver who caused harm more harshly. Moral luck names the tension between this practice and the intuition that people should be morally assessed only for what is under their control.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moral_luck"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Four dimensions of luck",
+      "body": "Thomas Nagel distinguishes resultant luck, concerning outcomes; circumstantial luck, concerning situations encountered; constitutive luck, concerning character and dispositions; and causal luck, concerning antecedent causes of action. Each challenges the control principle differently. Removing outcome luck from moral judgment does not resolve the influence of circumstances or character formation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moral_luck"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Ex ante and ex post assessment",
+      "body": "An ex ante assessment evaluates a decision using the information and alternatives available when it was made. An ex post assessment includes realized consequences. These assessments answer different questions: whether conduct was reasonable, and what harm actually occurred. Equal negligence can coexist with unequal duties of compensation without necessarily implying unequal culpability.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moral_luck",
+        "https://en.wikipedia.org/wiki/Control_principle"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Competing philosophical responses",
+      "body": "One response rejects outcome-sensitive blame and locates responsibility in choices or quality of will. Another argues that actual outcomes legitimately shape moral relations, even when chance intervenes. Bernard Williams's discussion of agent-regret illustrates how a person may have distinctive reasons for regret without being culpable. These are normative arguments, not hypotheses that can be settled solely by measuring people's intuitions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moral_luck",
+        "https://en.wikipedia.org/wiki/Moral_responsibility"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Accountability under uncertainty",
+      "body": "In safety-critical institutions, punishing only harmful outcomes can overlook equally dangerous near misses and discourage reporting. Yet ignoring actual harm would neglect victims and remedial obligations. A defensible accountability system can distinguish decision quality, culpability, causal contribution and responsibility for repair. Moral luck exposes why collapsing these dimensions into a single judgment is conceptually and operationally problematic.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moral_luck",
+        "https://en.wikipedia.org/wiki/Control_principle"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Moral luck",
+      "url": "https://en.wikipedia.org/wiki/Moral_luck",
+      "rationale": "Foundational overview and references."
+    },
+    {
+      "title": "Control principle",
+      "url": "https://en.wikipedia.org/wiki/Control_principle",
+      "rationale": "Examine a central related concept."
+    },
+    {
+      "title": "Moral responsibility",
+      "url": "https://en.wikipedia.org/wiki/Moral_responsibility",
+      "rationale": "Explore the wider theoretical context."
+    }
+  ]
+}
