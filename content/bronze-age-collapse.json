@@ -1,0 +1,69 @@
+{
+  "id": "bronze-age-collapse",
+  "title": "The Bronze Age collapse",
+  "domain": "History & geopolitics",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "When interconnected kingdoms disappeared",
+      "body": "Around the transition from the thirteenth to the twelfth century BCE, several eastern Mediterranean palace societies experienced destruction, political fragmentation or abandonment. The Hittite imperial system disappeared, Mycenaean palace administration ended, and Egypt survived under considerable pressure. These developments were neither perfectly simultaneous nor universal. The puzzle is why several powerful societies became vulnerable within a relatively short historical interval.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "The political economy of bronze",
+      "body": "Bronze production required copper and usually tin, often obtained through long-distance exchange. Palace administrations also coordinated agricultural surpluses, specialized labor and elite consumption. Such networks could increase productivity while making particular institutions dependent on reliable flows of goods and tribute. Disruption of trade need not eliminate bronze production everywhere, but could undermine the political arrangements that sustained it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Reconstructing a crisis from incomplete evidence",
+      "body": "Archaeologists combine destruction layers, ceramics, inscriptions, pollen records and other environmental proxies. Each has a different temporal resolution. A drought signal in a regional sediment core cannot by itself establish the cause of a particular city's destruction. Egyptian inscriptions describing foreign enemies also reflect royal political messaging. Establishing causal order requires independent dating and evidence connecting proposed mechanisms to local outcomes.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse",
+        "https://en.wikipedia.org/wiki/Sea_Peoples"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "A cascade rather than a single cause",
+      "body": "Drought, warfare, migration, internal conflict and trade disruption may have interacted. In a network model, the failure of one node can remove supplies or revenue from another, producing secondary failures. But a plausible cascade is not proof of a historical cascade: researchers must establish actual dependencies and explain why some communities survived. The label Sea Peoples does not identify a single established cause of the regional transformations.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse",
+        "https://en.wikipedia.org/wiki/Systems_collapse"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Resilience versus efficiency",
+      "body": "The collapse illustrates the distinction between the survival of a political system and the survival of its population. Some communities reorganized outside palace institutions, and regional trajectories differed considerably. Modern supply-chain resilience offers a useful analogy: specialization creates gains but may expose critical dependencies. The analogy must remain conditional because ancient institutions, transport constraints and political authority differ fundamentally from modern markets.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse",
+        "https://en.wikipedia.org/wiki/Sea_Peoples"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Late Bronze Age collapse",
+      "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse",
+      "rationale": "Historical overview and bibliography."
+    },
+    {
+      "title": "Sea Peoples",
+      "url": "https://en.wikipedia.org/wiki/Sea_Peoples",
+      "rationale": "Explore a central mechanism or historical context."
+    },
+    {
+      "title": "Systems collapse",
+      "url": "https://en.wikipedia.org/wiki/Systems_collapse",
+      "rationale": "Compare with a broader explanatory framework."
+    }
+  ]
+}
