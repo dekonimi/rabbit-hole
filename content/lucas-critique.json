@@ -1,0 +1,68 @@
+{
+  "id": "lucas-critique",
+  "title": "The Lucas critique",
+  "domain": "Economics & finance",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Why successful forecasts can fail after policy changes",
+      "body": "A statistical relationship estimated under one policy regime may cease to hold when policymakers deliberately exploit it. Robert Lucas argued that economic agents adapt their decisions to policy rules, so historical correlations need not remain stable under intervention. A forecasting model can therefore perform well historically while giving misleading counterfactual policy predictions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lucas_critique"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Expectations change the mechanism",
+      "body": "Consider an expectations-augmented Phillips curve: inflation equals expected inflation minus a coefficient times the unemployment gap, plus a supply shock. If a central bank repeatedly attempts to reduce unemployment through unexpected inflation, workers and firms may revise their expectations. The observed relationship between inflation and unemployment changes because the policy changes the behavior generating the data.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lucas_critique"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Reduced form versus structural parameters",
+      "body": "A reduced-form coefficient summarizes equilibrium relationships under a particular institutional environment. Structural modeling instead attempts to describe preferences, technologies, constraints and information that generate those relationships. For example, a consumption response to tax rebates depends on whether households expect future taxes, face liquidity constraints or perceive the change as permanent. The same observed income coefficient can conceal different mechanisms.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lucas_critique"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "The limits of structural invariance",
+      "body": "Microfoundations do not automatically solve the problem. Preferences, institutions, information acquisition and market structure may themselves respond to policy. Rational expectations is a modeling assumption, not an empirical guarantee that agents immediately understand a new regime. Structural models also face identification problems: multiple parameter combinations can reproduce similar historical observations while implying different counterfactual outcomes.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lucas_critique",
+        "https://en.wikipedia.org/wiki/Dynamic_stochastic_general_equilibrium"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "A general lesson for institutional design",
+      "body": "The critique applies conceptually whenever an intervention changes the decision rules of the people being modeled. A hospital's historical relationship between staffing and throughput may change after a new reimbursement rule alters referral patterns or discharge incentives. Causal estimates require an explicit account of which mechanisms remain invariant across environments. This connects the Lucas critique to transportability in causal inference, without implying that every historical estimate becomes invalid after intervention.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lucas_critique",
+        "https://en.wikipedia.org/wiki/Rational_expectations"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Lucas critique",
+      "url": "https://en.wikipedia.org/wiki/Lucas_critique",
+      "rationale": "Foundational overview and references."
+    },
+    {
+      "title": "Rational expectations",
+      "url": "https://en.wikipedia.org/wiki/Rational_expectations",
+      "rationale": "Explore a related mechanism or theoretical framework."
+    },
+    {
+      "title": "Dynamic stochastic general equilibrium",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_stochastic_general_equilibrium",
+      "rationale": "Extend the analysis into a neighboring concept."
+    }
+  ]
+}
