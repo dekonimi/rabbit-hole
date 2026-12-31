@@ -1,0 +1,69 @@
+{
+  "id": "printing-revolution",
+  "title": "The printing revolution",
+  "domain": "History & geopolitics",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "When copying became scalable",
+      "body": "Movable-type printing in fifteenth-century Europe dramatically changed the economics of reproducing texts. It did not invent printing: woodblock printing and movable type had earlier histories in East Asia. Gutenberg's contribution belonged to a particular combination of type, ink, press technology and commercial conditions. The transformation involved distribution and institutions as much as machinery.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Printing_revolution"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Fixed costs and marginal costs",
+      "body": "A manuscript requires substantial copying labor for every additional copy. Printing requires upfront typesetting and preparation, after which additional copies can be produced at lower marginal cost. In a simplified model, average cost is F/N + c, where F is setup cost, N the print run and c marginal cost. Larger audiences make printing more economical, but uncertain demand exposes publishers to inventory risk.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Printing_revolution"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Knowledge networks and standardization",
+      "body": "Multiple readers could consult substantially similar editions, compare arguments and circulate corrections. Printed tables, diagrams and reference works supported cumulative scholarship. Yet early printing did not guarantee textual accuracy: compositors introduced errors, editions varied and unauthorized reprints circulated. Standardization emerged through editorial practices, commercial incentives and scholarly institutions rather than automatically from the press.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Printing_revolution",
+        "https://en.wikipedia.org/wiki/Movable_type"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Did printing cause the Reformation?",
+      "body": "Printing facilitated rapid circulation of religious controversy, including vernacular pamphlets. Establishing its causal contribution requires distinguishing technological availability from literacy, urbanization, political protection and existing religious conflict. Historical studies exploiting differences in printing adoption can illuminate associations and potential causal effects, but adoption was not randomly assigned and geographic instruments require careful assumptions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Printing_revolution",
+        "https://en.wikipedia.org/wiki/History_of_printing"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "From scarcity of copies to scarcity of attention",
+      "body": "Lower reproduction costs expand the range of available texts while shifting bottlenecks toward discovery, credibility and attention. Publishers, censors, libraries and reviewers became important intermediaries. Digital platforms exhibit a related shift, although their distribution economics and feedback mechanisms differ. The central lesson is that reducing information production costs does not automatically improve knowledge: selection and verification institutions become increasingly consequential.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Printing_revolution",
+        "https://en.wikipedia.org/wiki/Movable_type"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Printing revolution",
+      "url": "https://en.wikipedia.org/wiki/Printing_revolution",
+      "rationale": "Historical overview and bibliography."
+    },
+    {
+      "title": "Movable type",
+      "url": "https://en.wikipedia.org/wiki/Movable_type",
+      "rationale": "Explore a central mechanism or historical context."
+    },
+    {
+      "title": "History of printing",
+      "url": "https://en.wikipedia.org/wiki/History_of_printing",
+      "rationale": "Compare with a broader explanatory framework."
+    }
+  ]
+}
