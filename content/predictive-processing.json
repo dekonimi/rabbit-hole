@@ -1,0 +1,69 @@
+{
+  "id": "predictive-processing",
+  "title": "Predictive processing",
+  "domain": "Psychology & philosophy",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Perception as inference",
+      "body": "The retinal image does not uniquely specify its causes: different combinations of lighting, distance and object shape can produce similar sensory signals. Predictive processing proposes that perception involves estimating those hidden causes using prior expectations and incoming evidence. This is a family of theories, not an established explanation of every cognitive process.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Predictive_coding"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Prediction errors",
+      "body": "In hierarchical predictive coding, higher levels generate predictions about lower-level activity, while discrepancies can drive updates. A simplified Gaussian model combines a prior mean m with observation x using their precisions, the inverse variances: posterior mean = (π_prior m + π_data x)/(π_prior + π_data). A surprising observation matters more when the sensory evidence is reliable.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Predictive_coding"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Precision and attention",
+      "body": "Prediction errors are not equally informative. A system that estimates the reliability of its signals can amplify errors from trusted channels and discount noisy ones. Some predictive-processing accounts interpret attention as precision weighting. This offers a computational explanation for selective sensitivity, but the mapping between mathematical precision and particular neural circuits remains an empirical question.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Predictive_coding",
+        "https://en.wikipedia.org/wiki/Bayesian_brain"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "What would count as evidence?",
+      "body": "Reduced neural responses to expected stimuli are consistent with predictive coding, but adaptation and repetition suppression can produce similar patterns. Experiments must manipulate expectation independently of stimulus repetition and compare competing models. Evidence that expectations influence perception is not sufficient to establish a specific hierarchical neural implementation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Predictive_coding",
+        "https://en.wikipedia.org/wiki/Free_energy_principle"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "From perception to action",
+      "body": "Active inference extends the framework by considering how actions change sensory observations. An agent can reduce uncertainty by sampling the world or pursue preferred outcomes through action. Variational free energy provides a tractable bound on negative log model evidence under specified assumptions. Its breadth creates a challenge: an explanation that accommodates many behaviors must still generate discriminating, testable predictions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Predictive_coding",
+        "https://en.wikipedia.org/wiki/Bayesian_brain"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Predictive coding",
+      "url": "https://en.wikipedia.org/wiki/Predictive_coding",
+      "rationale": "Foundational overview and references."
+    },
+    {
+      "title": "Bayesian brain",
+      "url": "https://en.wikipedia.org/wiki/Bayesian_brain",
+      "rationale": "Examine a central related concept."
+    },
+    {
+      "title": "Free energy principle",
+      "url": "https://en.wikipedia.org/wiki/Free_energy_principle",
+      "rationale": "Explore the wider theoretical context."
+    }
+  ]
+}
