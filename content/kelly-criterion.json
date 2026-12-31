@@ -1,0 +1,68 @@
+{
+  "id": "kelly-criterion",
+  "title": "The Kelly criterion",
+  "domain": "Economics & finance",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Why maximizing expected profit can destroy wealth",
+      "body": "Imagine repeatedly betting on a favorable coin toss. A win doubles the stake and a loss destroys it. With a 60% chance of winning, betting everything maximizes expected wealth after any fixed number of rounds, yet the probability of eventual ruin is one. The Kelly criterion instead maximizes expected logarithmic wealth, capturing the multiplicative nature of repeated investment returns.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kelly_criterion"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Deriving the optimal fraction",
+      "body": "Let p be the probability of winning, q = 1 − p, b the net odds, and f the fraction of wealth wagered. Expected log growth is g(f) = p ln(1+bf) + q ln(1−f). Setting its derivative to zero gives f* = (bp−q)/b. For even odds and p = 0.6, the optimal fraction is 20%. The concavity of the logarithm makes the stationary point a maximum.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kelly_criterion"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Growth versus volatility",
+      "body": "At even odds with p = 0.6, betting 20% gives expected log growth of approximately 2.01% per round. Betting 40% gives approximately −0.24%, despite a positive expected arithmetic return. This illustrates volatility drag: losses and gains compound asymmetrically. Under independent identically distributed outcomes, the law of large numbers connects expected log growth to long-run realized log growth.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kelly_criterion"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Estimation error and fractional Kelly",
+      "body": "The theoretical optimum assumes known probabilities and payoffs. If an estimated win probability of 60% is actually 52%, a 20% stake produces negative expected log growth. Fractional Kelly reduces exposure and sensitivity to estimation error, at the cost of lower growth under the assumed model. It does not eliminate drawdowns or guarantee safety. Correlated bets, changing distributions and borrowing constraints further complicate portfolio applications.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kelly_criterion",
+        "https://en.wikipedia.org/wiki/Risk_of_ruin"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "From optimal growth to decision theory",
+      "body": "Log utility is one particular preference specification, not a universal objective. An investor with finite horizons, spending obligations or minimum wealth constraints may rationally choose a different allocation. Under a continuous diffusion model with constant parameters, the unconstrained log-optimal risky exposure is excess expected return divided by variance. That result is highly sensitive to expected return estimates and does not transfer unchanged to markets with jumps, costs or leverage constraints.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kelly_criterion",
+        "https://en.wikipedia.org/wiki/Expected_logarithmic_utility"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Kelly criterion",
+      "url": "https://en.wikipedia.org/wiki/Kelly_criterion",
+      "rationale": "Foundational overview and references."
+    },
+    {
+      "title": "Expected logarithmic utility",
+      "url": "https://en.wikipedia.org/wiki/Expected_logarithmic_utility",
+      "rationale": "Explore a related mechanism or theoretical framework."
+    },
+    {
+      "title": "Risk of ruin",
+      "url": "https://en.wikipedia.org/wiki/Risk_of_ruin",
+      "rationale": "Extend the analysis into a neighboring concept."
+    }
+  ]
+}
