@@ -1,0 +1,69 @@
+{
+  "id": "percolation-theory",
+  "title": "Percolation theory",
+  "domain": "Technology & complex systems",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Connectivity can change abruptly",
+      "body": "Imagine a grid in which each connection is independently open with probability p. At low p, open connections form small isolated clusters. Above a critical probability, a connected cluster can span arbitrarily large distances in an infinite lattice. Percolation studies how local random connectivity generates this global transition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Percolation_theory"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "A branching approximation",
+      "body": "On an infinite regular tree with degree z, a reached vertex has z−1 forward edges. The expected number of open descendants is p(z−1). The branching process becomes supercritical when this exceeds one, giving threshold p_c = 1/(z−1). Lattices contain loops, so this tree calculation cannot generally be transferred to them unchanged.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Percolation_theory"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Criticality and scaling",
+      "body": "For independent bond percolation on the infinite square lattice, the critical probability is exactly 1/2. Near criticality, the characteristic correlation length diverges according to ξ ∝ |p−p_c|^(−ν). In standard two-dimensional percolation, ν = 4/3. Critical exponents describe scaling behavior rather than the precise microscopic geometry of individual clusters.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Percolation_theory",
+        "https://en.wikipedia.org/wiki/Percolation_threshold"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Finite systems and correlated failures",
+      "body": "Real networks are finite, so the sharp infinite-system transition becomes a probabilistic crossover. Spatial correlations, heterogeneous degrees and targeted failures can change connectivity substantially. A threshold calculated for independent random failures may underestimate vulnerability when nearby components share a common cause of failure. Finite-size scaling and explicit dependence models address different parts of this problem.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Percolation_theory",
+        "https://en.wikipedia.org/wiki/Phase_transition"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Epidemics and infrastructure",
+      "body": "Under suitable assumptions, the final set infected in an SIR epidemic can be related to a percolation cluster, with transmissibility playing the role of bond occupation probability. Shared infectious periods can induce dependence between transmission events, so independent bond percolation is not universally exact. Similar connectivity questions arise in porous materials and infrastructure resilience, but functional service may require more than the existence of a connected path.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Percolation_theory",
+        "https://en.wikipedia.org/wiki/Percolation_threshold"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Percolation theory",
+      "url": "https://en.wikipedia.org/wiki/Percolation_theory",
+      "rationale": "Foundational overview and bibliography."
+    },
+    {
+      "title": "Percolation threshold",
+      "url": "https://en.wikipedia.org/wiki/Percolation_threshold",
+      "rationale": "Explore the underlying formal concept."
+    },
+    {
+      "title": "Phase transition",
+      "url": "https://en.wikipedia.org/wiki/Phase_transition",
+      "rationale": "Extend the analysis to a related framework."
+    }
+  ]
+}
