@@ -1,0 +1,69 @@
+{
+  "id": "byzantine-fault-tolerance",
+  "title": "Byzantine fault tolerance",
+  "domain": "Technology & complex systems",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Agreement when participants may lie",
+      "body": "Distributed computers must sometimes agree even when some participants send contradictory messages, fail unpredictably or behave maliciously. Byzantine faults are more general than crashes because a faulty node can present different versions of events to different peers. A consensus protocol must preserve agreement despite this behavior within a specified fault model.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Byzantine_fault"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Safety and liveness",
+      "body": "Safety means that correct participants do not decide incompatible values; liveness means that progress eventually occurs under the protocol's assumptions. A system that never decides anything can trivially preserve safety but is useless. Network timing, authentication and the number of faulty participants determine which combinations of guarantees are achievable.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Byzantine_fault"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Why three times the faults matters",
+      "body": "In classical partially synchronous Byzantine state-machine replication with n = 3f+1 replicas, quorums of 2f+1 intersect in at least f+1 replicas. Since at most f are Byzantine, their intersection contains at least one correct replica. This arithmetic supports safety when combined with appropriate voting and locking rules. Quorum intersection alone does not establish a complete consensus protocol.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Byzantine_fault",
+        "https://en.wikipedia.org/wiki/Byzantine_fault_tolerance"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Timing assumptions and impossibility",
+      "body": "The FLP impossibility result shows that deterministic consensus cannot guarantee termination in a fully asynchronous message-passing system with even one possible crash fault. Practical protocols can use partial synchrony or randomization to obtain progress under different assumptions. Authentication changes what messages can be forged but does not prevent a compromised participant from signing conflicting statements.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Byzantine_fault",
+        "https://en.wikipedia.org/wiki/Practical_Byzantine_Fault_Tolerance"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Trust is relocated, not eliminated",
+      "body": "Permissioned Byzantine replication relies on a bounded number of compromised identities. Open participation introduces the Sybil problem: an adversary may create many identities. Proof-of-work and proof-of-stake systems instead impose resource-based assumptions and have different finality and security properties. The appropriate design depends on the threat model; ordinary crash-tolerant replication may be sufficient when participants share an administrative trust boundary.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Byzantine_fault",
+        "https://en.wikipedia.org/wiki/Byzantine_fault_tolerance"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Byzantine fault",
+      "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+      "rationale": "Foundational overview and bibliography."
+    },
+    {
+      "title": "Byzantine fault tolerance",
+      "url": "https://en.wikipedia.org/wiki/Byzantine_fault_tolerance",
+      "rationale": "Explore the underlying formal concept."
+    },
+    {
+      "title": "Practical Byzantine Fault Tolerance",
+      "url": "https://en.wikipedia.org/wiki/Practical_Byzantine_Fault_Tolerance",
+      "rationale": "Extend the analysis to a related framework."
+    }
+  ]
+}
