@@ -1,0 +1,68 @@
+{
+  "id": "jevons-paradox",
+  "title": "The Jevons paradox",
+  "domain": "Economics & finance",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "When efficiency increases consumption",
+      "body": "A more efficient technology uses fewer resources per unit of service. But if it also makes the service cheaper, demand can increase. William Stanley Jevons argued in the nineteenth century that improved steam-engine efficiency could expand rather than contract coal consumption. The paradox concerns total resource use, not the engineering efficiency of an individual machine.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jevons_paradox"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Separating efficiency from demand",
+      "body": "Let resource use E = Q/η, where Q is service consumption and η is efficiency. If efficiency doubles while service consumption rises by 50%, resource use falls by 25%. If service consumption triples, resource use rises by 50%. Efficiency gains and behavioral responses are separate variables; the direction of aggregate resource use depends on both.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jevons_paradox"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Elasticity and the rebound threshold",
+      "body": "Assume the resource price is fixed and the service price is entirely proportional to resource use per unit. Then a 1% efficiency improvement reduces service price by approximately 1%. With demand elasticity ε expressed as a positive magnitude, the local change in resource use is approximately (ε−1) times the efficiency change. Backfire occurs when ε exceeds one under these assumptions. Fixed costs, imperfect pass-through and changing resource prices alter the threshold.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jevons_paradox"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Direct, indirect and economy-wide rebound",
+      "body": "Direct rebound concerns increased consumption of the newly efficient service. Indirect rebound arises when monetary savings are spent on other resource-intensive activities. Economy-wide effects include changes in production structure, technology adoption and relative prices. Measuring these requires a credible counterfactual: observed consumption growth after an efficiency improvement is not sufficient evidence that the improvement caused backfire.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jevons_paradox",
+        "https://en.wikipedia.org/wiki/Price_elasticity_of_demand"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Efficiency policy and AI",
+      "body": "Cheaper inference may enable new AI applications and increase total computational demand. Whether electricity consumption rises depends on adoption, hardware efficiency, utilization and the energy intensity of the broader system. The policy implication is not to abandon efficiency, which can create substantial welfare gains, but to distinguish efficiency objectives from absolute resource constraints. Pricing externalities or imposing binding resource caps changes the incentives that generate rebound.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jevons_paradox",
+        "https://en.wikipedia.org/wiki/Rebound_effect_(conservation)"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Jevons paradox",
+      "url": "https://en.wikipedia.org/wiki/Jevons_paradox",
+      "rationale": "Foundational overview and references."
+    },
+    {
+      "title": "Rebound effect (conservation)",
+      "url": "https://en.wikipedia.org/wiki/Rebound_effect_(conservation)",
+      "rationale": "Explore a related mechanism or theoretical framework."
+    },
+    {
+      "title": "Price elasticity of demand",
+      "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_demand",
+      "rationale": "Extend the analysis into a neighboring concept."
+    }
+  ]
+}
