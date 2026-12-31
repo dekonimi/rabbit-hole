@@ -1,0 +1,69 @@
+{
+  "id": "great-divergence",
+  "title": "The Great Divergence",
+  "domain": "History & geopolitics",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Why did industrialization happen unevenly?",
+      "body": "Before industrialization, several regions of Eurasia sustained sophisticated commercial economies, manufacturing and extensive trade. Britain subsequently experienced sustained mechanization and rising output per person, followed by other regions at different times. The Great Divergence asks why these trajectories separated, and when the separation became substantial. Both the timing and causal explanation remain contested.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Divergence"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Energy and relative prices",
+      "body": "One influential explanation emphasizes Britain's relatively high wages and accessible coal. Labor-saving machinery becomes attractive when the value of labor displaced exceeds capital and energy costs. A technology profitable in one economy may therefore be unattractive elsewhere. This mechanism explains incentives to adopt or develop particular technologies, but relative prices themselves require explanation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Divergence"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Measuring divergence",
+      "body": "Historical GDP per capita estimates reconstruct production and population from incomplete records. Real wage comparisons instead price consumption baskets against recorded earnings. These measures can disagree because they cover different populations, household arrangements and economic activities. Regional comparisons also matter: comparing England with all of China may obscure differences between their most commercially developed regions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Divergence",
+        "https://en.wikipedia.org/wiki/Industrial_Revolution"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Competing causal accounts",
+      "body": "Institutional explanations emphasize property rights, political constraints and incentives for investment. Other accounts emphasize coal, colonial resources, scientific culture, global trade and accumulated technological capabilities. Kenneth Pomeranz's comparative approach challenges accounts that assume a large early European advantage. These hypotheses are not mutually exclusive, and identifying their independent contributions is difficult because many explanatory variables evolved together.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Divergence",
+        "https://en.wikipedia.org/wiki/Malthusian_trap"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Escaping a constraint rather than winning a race",
+      "body": "In a simplified Malthusian model, productivity improvements can raise population until income per person returns toward subsistence. Sustained industrial growth changes that relationship through technological progress, energy use and eventually demographic transition. The divergence is therefore not merely a comparison of national wealth: it concerns changes in the mechanisms linking productivity, population and resources. No single model adequately captures the entire historical transition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Divergence",
+        "https://en.wikipedia.org/wiki/Industrial_Revolution"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Great Divergence",
+      "url": "https://en.wikipedia.org/wiki/Great_Divergence",
+      "rationale": "Historical overview and bibliography."
+    },
+    {
+      "title": "Industrial Revolution",
+      "url": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+      "rationale": "Explore a central mechanism or historical context."
+    },
+    {
+      "title": "Malthusian trap",
+      "url": "https://en.wikipedia.org/wiki/Malthusian_trap",
+      "rationale": "Compare with a broader explanatory framework."
+    }
+  ]
+}
