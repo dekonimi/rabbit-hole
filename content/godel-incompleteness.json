@@ -1,0 +1,69 @@
+{
+  "id": "godel-incompleteness",
+  "title": "Gödel's incompleteness theorems",
+  "domain": "Science & mathematics",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Can mathematics prove every mathematical truth?",
+      "body": "Gödel showed that sufficiently expressive, consistent, effectively axiomatized formal systems cannot settle every statement in their language. This is not a claim that mathematics is unreliable. It identifies a structural limit on formal proof systems capable of representing elementary arithmetic.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Turning syntax into arithmetic",
+      "body": "Gödel numbering encodes symbols, formulas and proofs as natural numbers. Once syntactic relations are represented arithmetically, a formal system can express statements about its own proofs. This bridge between arithmetic and metamathematics is crucial: self-reference is constructed through precise encoding rather than an informal sentence such as the liar paradox.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "The diagonal construction",
+      "body": "The diagonal lemma permits a sentence G that is provably equivalent, within an appropriate theory, to a statement asserting that G has no proof in that theory. If the theory is consistent, it cannot prove G. Gödel's original argument used a stronger condition for the other direction; Rosser's refinement obtains undecidability from consistency alone. The result depends on effective axiomatization and sufficient arithmetic strength.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems",
+        "https://en.wikipedia.org/wiki/G%C3%B6del_numbering"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "Why adding axioms does not finish the job",
+      "body": "Adding an undecidable sentence as an axiom may settle that sentence, but if the enlarged system remains consistent, effectively axiomatized and sufficiently expressive, incompleteness applies again. The second incompleteness theorem also limits a suitable consistent theory's ability to prove its own standard formalized consistency statement. Stronger theories may prove consistency of weaker ones, so this is not a prohibition on all consistency proofs.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems",
+        "https://en.wikipedia.org/wiki/Peano_axioms"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "What incompleteness does not imply",
+      "body": "The theorems do not establish that humans transcend computation, that every scientific theory is incomplete in the same technical sense, or that all formal systems are undecidable. Presburger arithmetic, which lacks unrestricted multiplication, is decidable. The important distinction is between truth in an intended interpretation, derivability from axioms and the computational properties of a proof system.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems",
+        "https://en.wikipedia.org/wiki/G%C3%B6del_numbering"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Gödel's incompleteness theorems",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems",
+      "rationale": "Foundational overview and references."
+    },
+    {
+      "title": "Gödel numbering",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del_numbering",
+      "rationale": "Explore a related formal mechanism."
+    },
+    {
+      "title": "Peano axioms",
+      "url": "https://en.wikipedia.org/wiki/Peano_axioms",
+      "rationale": "Extend the analysis into a neighboring concept."
+    }
+  ]
+}
