@@ -1,0 +1,69 @@
+{
+  "id": "entropy",
+  "title": "Entropy",
+  "domain": "Science & mathematics",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Why disorder is an inadequate definition",
+      "body": "Entropy is often described as disorder, but that metaphor breaks down quickly. A gas at equilibrium has high entropy because an enormous number of microscopic arrangements correspond to its macroscopic state. Entropy is more precisely connected to the multiplicity or probability distribution of possible states than to how messy something looks.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Entropy"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Counting microscopic possibilities",
+      "body": "For equally probable microstates, Boltzmann's formula is S = k_B ln W. If two independent systems have W1 and W2 possible states, their combined multiplicity is W1W2, so their entropies add. The logarithm converts multiplicative possibilities into an extensive quantity. This explains why doubling an ordinary homogeneous system at fixed intensive conditions doubles its thermodynamic entropy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Entropy"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "From thermodynamics to information",
+      "body": "Shannon entropy H = −Σ p_i log₂ p_i measures average information in bits for a discrete distribution. A fair coin yields one bit per toss; a coin with probability 0.99 of heads yields about 0.081 bits. Gibbs entropy has a related mathematical form with a physical constant and natural logarithms. The formal resemblance does not mean that every information entropy is automatically a thermodynamic entropy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Entropy",
+        "https://en.wikipedia.org/wiki/Information_entropy"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "The arrow of time",
+      "body": "Microscopic dynamics can be reversible while macroscopic entropy tends to increase. A low-entropy initial macrostate occupies a tiny portion of accessible phase space, and typical trajectories evolve toward larger macrostates. Fine-grained Gibbs entropy is conserved under Hamiltonian evolution; coarse-graining and initial conditions matter when explaining irreversible macroscopic behavior. This is subtler than saying that microscopic laws force disorder to increase.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Entropy",
+        "https://en.wikipedia.org/wiki/Landauer%27s_principle"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Information has physical consequences",
+      "body": "Landauer's principle gives a minimum heat cost of k_B T ln 2 for erasing one unbiased bit in an ideal cyclic process coupled to a thermal reservoir. It concerns logically irreversible operations, not a universal energy cost for every computation. Reversible computing can in principle avoid that particular bound, though real hardware has other losses. Information processing is constrained by physics, but Shannon entropy alone cannot predict a computer's electricity bill.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Entropy",
+        "https://en.wikipedia.org/wiki/Information_entropy"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Entropy",
+      "url": "https://en.wikipedia.org/wiki/Entropy",
+      "rationale": "Foundational overview and references."
+    },
+    {
+      "title": "Information entropy",
+      "url": "https://en.wikipedia.org/wiki/Information_entropy",
+      "rationale": "Explore a related formal mechanism."
+    },
+    {
+      "title": "Landauer's principle",
+      "url": "https://en.wikipedia.org/wiki/Landauer%27s_principle",
+      "rationale": "Extend the analysis into a neighboring concept."
+    }
+  ]
+}
