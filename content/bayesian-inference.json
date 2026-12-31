@@ -1,0 +1,69 @@
+{
+  "id": "bayesian-inference",
+  "title": "Bayesian inference",
+  "domain": "Science & mathematics",
+  "language": "en",
+  "status": "draft",
+  "cards": [
+    {
+      "level": 1,
+      "title": "Why evidence is not enough",
+      "body": "A diagnostic test with 99% sensitivity and 95% specificity sounds impressive. Yet in a population with 1% prevalence, a positive result implies only about a 17% probability of disease. Evidence cannot be interpreted independently of the probability that preceded it. Bayesian inference formalizes this relationship, making explicit what ordinary intuition often neglects.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayesian_inference"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Updating odds",
+      "body": "Bayes' theorem can be expressed as posterior odds = prior odds × likelihood ratio. In the example, prior odds are 1:99 and the positive likelihood ratio is 0.99/0.05 = 19.8. Posterior odds become 1:5. The likelihood ratio describes how strongly the observation discriminates between hypotheses; it is not itself a probability that the hypothesis is true.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayesian_inference"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Learning distributions rather than point estimates",
+      "body": "Suppose a coin has unknown probability p of heads. A Beta(a,b) prior combined with h heads and t tails yields a Beta(a+h,b+t) posterior under independent Bernoulli sampling. With a uniform Beta(1,1) prior and eight heads in ten tosses, the posterior mean is 9/12 rather than 8/10. The entire posterior quantifies uncertainty, and its predictive distribution integrates over plausible values of p.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayesian_inference",
+        "https://en.wikipedia.org/wiki/Bayes_factor"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "When updating goes wrong",
+      "body": "Bayesian updating is coherent conditional on the specified model. If observations are correlated but treated as independent, multiplying likelihood ratios can produce excessive confidence. A misspecified likelihood can concentrate the posterior around a poor approximation to reality. Posterior predictive checks and sensitivity analysis probe different aspects of this problem; neither guarantees that an omitted causal mechanism has been discovered.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayesian_inference",
+        "https://en.wikipedia.org/wiki/Bayesian_model_comparison"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "Comparing explanations",
+      "body": "A Bayes factor compares marginal likelihoods, integrating each model's likelihood over its parameter prior. This can penalize flexible models that predict almost anything, but the result is sensitive to prior volume. Parameter estimation and model comparison therefore need not agree. In decision theory, posterior probabilities are only inputs: the optimal action additionally depends on the losses associated with false positives, false negatives and delay.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayesian_inference",
+        "https://en.wikipedia.org/wiki/Bayes_factor"
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "title": "Bayesian inference",
+      "url": "https://en.wikipedia.org/wiki/Bayesian_inference",
+      "rationale": "Foundational overview and references."
+    },
+    {
+      "title": "Bayes factor",
+      "url": "https://en.wikipedia.org/wiki/Bayes_factor",
+      "rationale": "Explore a related formal mechanism."
+    },
+    {
+      "title": "Bayesian model comparison",
+      "url": "https://en.wikipedia.org/wiki/Bayesian_model_comparison",
+      "rationale": "Extend the analysis into a neighboring concept."
+    }
+  ]
+}
