@@ -1,0 +1,3 @@
+# Content generation
+
+Write in English for an intellectually advanced generalist. Select diverse, substantive topics. Begin with a compelling insight, then increase conceptual complexity on every swipe: mechanisms, quantitative models or evidence, limitations and competing explanations, synthesis. Avoid repetition and arbitrary word limits. Use equations or diagrams where useful. Distinguish evidence, hypotheses and analogies. End with 3–5 curated further-reading links, preferably open access, each with a rationale. Check sources and links before marking a topic reviewed. Record attribution and licenses for reused material. Output one JSON file per topic conforming to schema.json. Drafts must remain explicitly marked draft.
